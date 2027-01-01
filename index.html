@@ -27,7 +27,6 @@
   ul { padding-left: 20px; margin: 8px 0; }
   li { margin: 5px 0; }
   a { color: var(--mint-deep); font-weight:800; }
-  .ph { background: #FCEBC2; padding: 0 4px; border-radius: 4px; color: #6B4B07; font-weight: 800; }
   table { width:100%; border-collapse: collapse; margin: 10px 0 4px; font-size: 14px; }
   th, td { text-align:left; padding: 9px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
   th { color: var(--ink); font-weight: 900; background: rgba(23,60,52,.04); }
@@ -49,72 +48,75 @@
     <p class="lede">This Privacy Policy explains how <strong>Anel Smajic</strong> ("we", "us") handles information in the mobile game <strong>Danii</strong> (the "Game").</p>
     <div class="meta">
       <span class="pill">Effective date: 1 January 2027</span>
-      <span class="pill coral">No data collected</span>
-      <span class="pill">No ads</span>
+      <span class="pill">Offline by default</span>
+      <span class="pill coral">No ads</span>
       <span class="pill">No tracking</span>
     </div>
     <nav class="toc" aria-label="Contents">
-      <a href="#summary">Summary</a><a href="#data">Data we collect</a><a href="#device">Device &amp; local data</a><a href="#third">Third parties</a><a href="#children">Children</a><a href="#changes">Changes</a><a href="#contact">Contact</a>
+      <a href="#summary">Summary</a><a href="#data">Data we collect</a><a href="#online">Online play</a><a href="#device">Device &amp; local data</a><a href="#third">Third parties</a><a href="#children">Children</a><a href="#changes">Changes</a><a href="#contact">Contact</a>
     </nav>
 
     <div class="callout" id="summary">
-      In short: <strong>Danii does not collect, transmit, sell or share any personal data.</strong> There are no accounts, no advertising, no analytics, no tracking and no third-party SDKs. The Game requests no Android permissions — not even Internet access.
+      In short: <strong>Play Offline sends no data at all.</strong> There are no accounts, no advertising, no analytics, no tracking and no third-party SDKs. If you choose <strong>Play Online</strong>, the Game connects to a game server to match you with other players and sends only your display name, chosen pal, a random player ID and your match actions/results so the match and online season can run. You can always play offline instead.
     </div>
 
     <h2 id="data">1. Information we collect</h2>
-    <p><strong>We collect no personal data and no other user data.</strong> Specifically, the Game does not collect:</p>
+    <p><strong>Offline play:</strong> we collect no personal data and no other user data. The Game does not collect or transmit:</p>
     <ul>
-      <li>names, email addresses, phone numbers or other account information (there are no accounts or logins);</li>
+      <li>email addresses, phone numbers or account information (there are no accounts or logins);</li>
       <li>location data (there is no location permission and no location access);</li>
-      <li>device identifiers, advertising IDs or other persistent identifiers;</li>
-      <li>contacts, photos, files, camera, microphone or health data;</li>
+      <li>advertising IDs, contacts, photos, files, camera, microphone or health data;</li>
       <li>usage analytics, crash reports, diagnostics or telemetry;</li>
       <li>payment or purchase information (the Game contains no in-app purchases in this version).</li>
     </ul>
+    <p><strong>Online play (only when you press Play Online):</strong> the Game sends your display name, your chosen pal, a random player ID created on your device, your steering inputs and your match actions/results to the game server selected in the Game. The server uses this to run the match, show your name to matched players, and save your online league, season points and medals. The server also receives your IP address and connection time as part of any internet connection, like any online service; it is used to deliver the connection and protect the service and is not stored in your player profile. We do not collect your email, contacts, location, advertising ID or analytics.</p>
 
-    <h2 id="device">2. Data stored on your device</h2>
-    <p>The Game saves your progress locally on your device so you can continue playing: your chosen player name, selected pal, unlocked pals, XP and level, league and season progress, medals, preferences (sound, pace, player count) and friends names you type into the local Friends Room. This information:</p>
-    <ul>
-      <li>is stored <strong>only on your device</strong> (in the app's local storage);</li>
-      <li>is <strong>not transmitted</strong> to us or anyone else — the Game has no Internet permission and no network code;</li>
-      <li>is removed when you clear the app's data or uninstall the Game.</li>
-    </ul>
+    <h2 id="online">2. Online play</h2>
+    <p>Play Online is optional. When you use it, the Game opens an encrypted (HTTPS/WSS) connection to the configured Danii game server. That server stores an online profile under your random player ID: display name, chosen pal, level you send, online league, monthly season points, match counters, online medals and leaderboard position. Your display name and match actions are visible to other players in the same match. There is no chat and no user-generated content.</p>
+    <p>Online profiles and match history are kept while the online service operates. To request deletion of your online profile, contact us at the address below and include the display name and approximate date you played; you can also clear the Game's local data at any time. If you disconnect or leave a match, your seat may be taken over by a bot for the rest of that match.</p>
+    <p>The Game falls back to an offline match against bots if no internet connection or server is available.</p>
+
+    <h2 id="device">3. Data stored on your device</h2>
+    <p>The Game saves your progress locally on your device so you can continue playing: your chosen player name, selected pal, unlocked pals, XP and level, league and season progress, medals, preferences (sound, pace, player count), friends names you type into the local Friends Room, and — if you use online play — your random online player ID, selected server and a local cache of your online profile and season leaderboard. This information is stored in the app's local storage and is removed when you clear the app's data or uninstall the Game. Offline progress is not transmitted anywhere; online play sends only the information described in section 2.</p>
     <p>The Game does not use cloud saves or cross-device sync in this version.</p>
 
-    <h2 id="third">3. Third parties, advertising and tracking</h2>
-    <p>We do <strong>not</strong> include any advertising networks, analytics providers, crash-reporting services, tracking SDKs or social sign-in SDKs. The Game contains <strong>no ads of any kind</strong> and no in-app purchases or billing library in this version. Because we collect no data, we do not sell or share personal information with third parties, and we do not use your information for targeted advertising.</p>
-    <p>If you tap the optional "Read the full privacy policy" link inside the Game, the policy opens in your device's browser. That action uses your browser and is governed by the browser's own privacy practices; the Game itself sends no data.</p>
+    <h2 id="third">4. Third parties, advertising and tracking</h2>
+    <p>We do <strong>not</strong> include any advertising networks, analytics providers, crash-reporting services, tracking SDKs or social sign-in SDKs. The Game contains <strong>no ads of any kind</strong> and no in-app purchases or billing library in this version. We do not sell or share personal information with third parties, and we do not use your information for targeted advertising. Online play uses the hosting provider that operates the game server on our behalf (for connectivity and server infrastructure); it processes the connection data described above only to run the service.</p>
+    <p>If you tap the optional "Read the full privacy policy" link inside the Game, the policy opens in your device's browser. That action uses your browser and is governed by the browser's own privacy practices.</p>
     <table>
       <thead><tr><th>Data type</th><th>Collected?</th><th>Shared?</th><th>Purpose</th></tr></thead>
       <tbody>
-        <tr><td>Personal information (name, email, account)</td><td>No</td><td>No</td><td>Not applicable</td></tr>
+        <tr><td>Name (display name you type)</td><td>Online play only</td><td>Shown to matched players; stored on the game server</td><td>Match display and online leaderboard</td></tr>
+        <tr><td>User ID (random player ID)</td><td>Online play only</td><td>Stored on the game server</td><td>Keep your online profile and season progress</td></tr>
+        <tr><td>Game actions and match results</td><td>Online play only</td><td>Processed by the game server; results shown to matched players</td><td>Run the online match and update online leagues, seasons and medals</td></tr>
+        <tr><td>IP address / connection time</td><td>Processed for any internet connection</td><td>Hosting provider as needed to deliver the connection</td><td>Connectivity, security and abuse prevention; not stored in your profile</td></tr>
         <tr><td>Location</td><td>No</td><td>No</td><td>Not applicable</td></tr>
-        <tr><td>Device or advertising identifiers</td><td>No</td><td>No</td><td>Not applicable</td></tr>
-        <tr><td>App activity / analytics / diagnostics</td><td>No</td><td>No</td><td>Not applicable</td></tr>
+        <tr><td>Advertising identifiers</td><td>No</td><td>No</td><td>Not applicable</td></tr>
+        <tr><td>Analytics / diagnostics / crash reports</td><td>No</td><td>No</td><td>Not applicable</td></tr>
         <tr><td>Purchase history</td><td>No</td><td>No</td><td>No purchases in this version</td></tr>
-        <tr><td>Game progress (local device only)</td><td>No — stays on device</td><td>No</td><td>Save your progress locally</td></tr>
+        <tr><td>Offline game progress</td><td>No — stays on device</td><td>No</td><td>Save your progress locally</td></tr>
       </tbody>
     </table>
 
-    <h2 id="permissions">4. Android permissions</h2>
-    <p>The Android app requests <strong>zero permissions</strong>, including no Internet, location, storage, camera, microphone, contacts or advertising-ID permission. The Game is fully playable offline.</p>
+    <h2 id="permissions">5. Android permissions</h2>
+    <p>The Android app requests only <strong>Internet</strong> and <strong>network state</strong> permissions, used solely for optional online play. There is no location, storage, camera, microphone, contacts or advertising-ID permission. Play Offline works with no connection and sends nothing.</p>
 
-    <h2 id="security">5. Security</h2>
-    <p>Because no data leaves your device, the risk of your personal information being exposed through the Game is minimal. The Game is self-contained and loads no remote content. Any information stored locally is protected by your device's own security (such as your screen lock and device encryption). No method of storage is 100% secure, so please keep your device protected.</p>
+    <h2 id="security">6. Security</h2>
+    <p>Online play uses encrypted HTTPS/WSS connections. There are no passwords or accounts to steal; your online identity is a random player ID stored on your device. Offline data is protected by your device's own security (such as your screen lock and device encryption). No method of storage or transmission is 100% secure, so please keep your device protected and do not use your real name as your display name.</p>
 
-    <h2 id="children">6. Children's privacy</h2>
-    <p>The Game is family-friendly and is designed to be safe for players of all ages. We do not knowingly collect any personal information from children or from anyone else — because the Game collects no personal information at all. There are no ads, no chat, no user-generated content and no social features connected to the internet. If you are a parent or guardian and have a question, please contact us.</p>
+    <h2 id="children">7. Children's privacy</h2>
+    <p>Play Offline is family-friendly and safe for players of all ages. Play Online lets you play with unknown players and shows a display name, so it is intended for players aged 13 and over and is not directed to children under 13. We do not knowingly collect personal information from children under 13. There is no chat and no user-generated content. Parents or guardians can contact us to request deletion of an online profile.</p>
 
-    <h2 id="rights">7. Your rights and choices</h2>
-    <p>Privacy laws such as the GDPR and CCPA give you rights to access, correct, delete, or restrict the processing of your personal data. Because we do not collect or hold any personal data about you, we have nothing to access, correct, delete or share. You can clear the locally stored Game data at any time by clearing the app's storage or uninstalling the Game. You may also contact us using the details below.</p>
+    <h2 id="rights">8. Your rights and choices</h2>
+    <p>Privacy laws such as the GDPR and CCPA give you rights to access, correct, delete, or restrict the processing of your personal data. Offline play holds no data about you on our side. For an online profile (random player ID and display name), you can ask us to access, correct or delete it by contacting us below. You can clear locally stored Game data at any time by clearing the app's storage or uninstalling the Game. You can choose Play Offline at any time to use the Game without any online data being sent.</p>
 
-    <h2 id="international">8. International transfers</h2>
-    <p>We do not transfer personal data internationally because we do not collect any personal data.</p>
+    <h2 id="international">9. International transfers</h2>
+    <p>When you use Play Online, your information is sent to the game server, which may be hosted in a different country than yours. We use encrypted connections and keep the data limited to what is needed to run the online match and season. Offline play involves no international transfer because nothing leaves your device.</p>
 
-    <h2 id="changes">9. Changes to this Privacy Policy</h2>
-    <p>We may update this Privacy Policy if the Game changes (for example, if a future version adds optional online services or purchases). Any changes will be posted on this page and the "Effective date" will be updated. If a future version ever collects data, we will update this policy and the Google Play Data safety section before that version is released, and will obtain any consent required by law.</p>
+    <h2 id="changes">10. Changes to this Privacy Policy</h2>
+    <p>We may update this Privacy Policy if the Game changes. Any changes will be posted on this page and the "Effective date" will be updated. If a future version adds new data collection, we will update this policy and the Google Play Data safety section before that version is released, and will obtain any consent required by law.</p>
 
-    <h2 id="contact">10. Contact us</h2>
+    <h2 id="contact">11. Contact us</h2>
     <p>If you have any questions about this Privacy Policy or the Game's privacy practices, please contact:</p>
     <p><strong>Anel Smajic</strong><br>
     Email: <a href="mailto:anelsmajic988@gmail.com">anelsmajic988@gmail.com</a></p>

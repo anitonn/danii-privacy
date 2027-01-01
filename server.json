@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "updatedAt": "2027-01-01T18:59:00Z",
+  "note": "Danii online server discovery. The app reads this file at Play Online; update the URLs here if the public server moves (no app rebuild needed).",
+  "servers": [
+    {
+      "id": "meadow-one",
+      "name": "Meadow One",
+      "region": "Global",
+      "wsUrl": "wss://encounter-chapel-intervention-prepared.trycloudflare.com/ws",
+      "httpUrl": "https://encounter-chapel-intervention-prepared.trycloudflare.com"
+    }
+  ]
+}
