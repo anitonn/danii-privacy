@@ -1,14 +1,15 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T18:59:00Z",
-  "note": "Danii online server discovery. The app reads this file at Play Online; update the URLs here if the public server moves (no app rebuild needed).",
+  "updatedAt": "2027-01-01T20:10:00Z",
+  "note": "Danii online server discovery (24/7 host). The app reads this file at Play Online; update the URLs here if the public server moves (no app rebuild needed). transport 'http' uses JSON long-poll over HTTPS because the shared Apache/Passenger host does not carry WebSocket frames reliably.",
   "servers": [
     {
       "id": "meadow-one",
       "name": "Meadow One",
       "region": "Global",
-      "wsUrl": "wss://encounter-chapel-intervention-prepared.trycloudflare.com/ws",
-      "httpUrl": "https://encounter-chapel-intervention-prepared.trycloudflare.com"
+      "transport": "http",
+      "httpUrl": "https://anii.ba/danii-online",
+      "wsUrl": ""
     }
   ]
 }
